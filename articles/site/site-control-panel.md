@@ -68,6 +68,12 @@ the Plus symbol, links to the form to create a new item.
   not limited to Time Zone, Language, Server Configuration, Session settings 
   and Meta Data.
 
+#### Notifications panel
+
+Shows whether something needs your attention, such as updates, changed overrides or urgent privacy requests. Green means that all is well. Orange or red means that you should have a look: select the notification to go to the right page.
+
+The notification for extensions is red when there are updates. From Joomla 5.4.9 and 6.2, it also names each extension that has a security update. Install those updates first.
+
 ## Tips
 
 Access from other pages: select the Joomla Logo.

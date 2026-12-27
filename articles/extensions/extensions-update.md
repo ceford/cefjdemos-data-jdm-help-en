@@ -37,6 +37,17 @@ Help articles:
 
 ![Extensions update list](../../../en/images/extensions/extensions-update/01-update-list.png)
 
+## Security Updates
+
+From Joomla 5.4.9 and 6.2, a label below the name shows that an update fixes a security problem, and how serious that problem is:
+
+- **Critical** or **High**: a red label. Install the update as soon as possible.
+- **Medium** or **Low**: an orange label.
+
+The label shows the most serious problem fixed since the version you have installed. That can be a problem fixed in an earlier version than the one now available.
+
+The developer of the extension supplies this information. An update without a label can fix a security problem too.
+
 ## Tips
 
 - Only extensions which support the Joomla! update system will be listed

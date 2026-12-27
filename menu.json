@@ -376,6 +376,7 @@
     "workflows": {
         "workflows.md": "Workflows: Introduction",
         "stages-basic-workflow.md": "Stages: Basic Workflow",
-        "transitions-basic-workflow.md": "Transitions: Basic Workflow"
+        "transitions-basic-workflow.md": "Transitions: Basic Workflow",
+        "workflow-editor.md": "Workflow Editor"
     }
 }
