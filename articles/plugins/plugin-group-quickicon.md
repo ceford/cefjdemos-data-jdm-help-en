@@ -9,7 +9,7 @@
 
 ## Group Description
 
-Quick Icons appear in panels in the Home Dashboard to provide easy visual access to Joomla features as an alternative to using the Administrator Menus. Some of the Quick Icons obtain additional information after initial display. The plugins are used to obtain that additional information. For example, this is the Update Checks panel showing that two Extension updates are available.
+Quick Icons appear in panels in the Home Dashboard to provide easy visual access to Joomla features as an alternative to using the Administrator Menus. Some of the Quick Icons obtain additional information after initial display. The plugins are used to obtain that additional information. For example, this is the Notifications panel showing that three extension updates are available, two of which are security updates.
 
 ![Home dashboard upate checks panel](../../../en/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ If you watch page load or reload carefully you will see the icons change colour 
 ### Quick Icon - Joomla! Extensions Updates Notification
 
 Checks for updates of your installed third-party extensions and notifies you when you visit the Home Dashboard page.
+
+From Joomla 5.4.9 and 6.2, the notification also names each extension that has a security update.
 
 - **Group** The group of this plugin (this value is compared with the group used in Quick Icons modules to inject icons).
 
